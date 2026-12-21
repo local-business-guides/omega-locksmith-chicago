@@ -42,4 +42,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/omega-locksmith-chicago/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/omega-locksmith-chicago/news/rss.xml)
-- [Main resource site](https://omega-locksmith-chicago.localwebsites.chatgpt.site/news/2026-12-15-omega-locksmith-adds-a-chicago-guide-and-podcast-for-drivers/)
+- [Main resource site](https://omega-locksmith-chicago-il.localwebsites.chatgpt.site/?utm_source=chatgpt.com)
